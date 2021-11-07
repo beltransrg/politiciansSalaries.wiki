@@ -14,35 +14,16 @@ Para ejecutar el script es necesario instalar las siguientes bibliotecas:
 La ejecución del fichero se lleva a cabo mediante el job de python scraper.py sin necesidad de incluir parámetros.
 En la carpeta docs/ se puede encontrar el resultado de la extracción en formato csv bajo el nombre "SPANISH_POLITICIANS_SALARIES.csv"
 
-##4. Distribución
- 
-├── LICENSE
-├── Makefile           
-├── README.md          
-├── data
-│   └── SPANISH_POLITICIANS_SALARIES.csv            <- Dataset generado
-│
-├── docs               <- A default Sphinx project; see sphinx-doc.org for details
-│   └── resultado_html <- En esta carpeta puede encontrar la descarga del notebook de jupyter ejecutado de principio a fin
-├── notebooks          <- En la carpeta notebooks encontramos un acceso vía notebook al código
-│
-├── pec1src            <- Código fuente empleado en este proyecto
-│   ├── __init__.py    <- Creación del módulo Python
-│   │
-│   ├── scrapper.py   	<- Módulo principal para ejecutar el proceso de extracción
-│   │				   		
-│   ├── writer  	<-  Módulo python encargado de generar el fichero de salida a partir de una lista proporcionada por el módulo scrapper.py
 
-
-## 5. Descripción del dataset. 
+## 4. Descripción del dataset. 
 El dataset generado recoge un conjunto de atributos asociados a diferentes cargos públicos. Se compone de una clave natural que es el nombre y una clave primaria autogenerada de manera automática en base al orden en el que está incluido en la página.
 El dataset se compone de un total de --- registros y --- atributos asociados a cada registro.
 
-## 6. Representación gráfica.
+## 5. Representación gráfica.
 
 
 
-## 7. Contenido.
+## 6. Contenido.
 Los campos que componen el dataset son:
 * Id:(Clave primaria) Identificador numérico asociado al orden de aparición en la página
 * Name: Nombre y apellidos de cada persona
@@ -52,22 +33,22 @@ Los campos que componen el dataset son:
 * Salary: Salario Bruto que recibe
 * Date: Fecha de extracción de la información
 
-## 8. Agradecimientos. 
+## 7. Agradecimientos. 
 Presentar al propietario del conjunto de datos. Es necesario
 incluir citas de análisis anteriores o, en caso de no haberlas, justificar esta
 búsqueda con análisis similares. Justificar qué pasos se han seguido para
 actuar de acuerdo a los principios éticos y legales en el contexto del proyecto.
 
 
-## 9. Inspiración.
+## 8. Inspiración.
 La generación de este dataset surge bajo la premisa de poder disponer de una herramienta de análisis de la gestión de los fondos públicos.
 El portal de Newtral resulta de gran utilidad para realizar búsquedas individuales pero gracias a este dataset se pueden realizar análisis sobre todo el conjunto de datos. La página se encuentra en constante evolución incluyendo nuevos datos, nuevas personas o actualizando los existentes. Debido a esta actualización es necesario disponer de un código capaz de generar el dataset de un modo automático para disponer de la información actualizada en todo momento.
 
-## 10. Licencia. 
+## 9. Licencia. 
 ● Database released under Open Database License, individual contents under Database Contents License
 
 
-## 11. Dataset. 
+## 10. Dataset. 
 Publicar el dataset obtenido(*) en formato CSV en Zenodo
 
 

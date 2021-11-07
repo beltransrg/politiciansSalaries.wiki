@@ -8,7 +8,7 @@ Partiendo de esta base, nuestro trabajo ha consistido en recopilar toda la infor
 ## 2. Título. 
 El dataset se ha generado bajo el nombre: SPANISH_POLITICIANS_SALARIES
 
-##3. Información general
+## 3. Información general
 Para ejecutar el script es necesario instalar las siguientes bibliotecas:
  pip install selenium
 La ejecución del fichero se lleva a cabo mediante el job de python scraper.py sin necesidad de incluir parámetros.

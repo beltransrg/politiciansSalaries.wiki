@@ -6,7 +6,7 @@ En diciembre de 2018 nacía el primer buscador de sueldos públicos de España, 
 Partiendo de esta base, nuestro trabajo ha consistido en recopilar toda la información posible en un dataset de carácter público para que la comunidad científica pueda realizar una labor de análisis más exhaustiva sobre la gestión del dinero público.
 
 ## 2. Título. 
-SPANISH_POLITICIANS_SALARIES
+El dataset se ha generado bajo el nombre: SPANISH_POLITICIANS_SALARIES
 
 ## 3. Descripción del dataset. 
 El dataset generado recoge un conjunto de atributos asociados a diferentes cargos públicos. Se compone de una clave natural que es el nombre y una clave primaria autogenerada de manera automática en base al orden en el que está incluido en la página.
@@ -33,11 +33,9 @@ búsqueda con análisis similares. Justificar qué pasos se han seguido para
 actuar de acuerdo a los principios éticos y legales en el contexto del proyecto.
 
 
-## 7. Inspiración. 
-Explicar por qué es interesante este conjunto de datos y qué
-preguntas se pretenden responder. Es necesario comparar con los análisis
-anteriores presentados en el apartado 6.
-
+## 7. Inspiración.
+La generación de este dataset surge bajo la premisa de poder disponer de una herramienta de análisis de la gestión de los fondos públicos.
+El portal de Newtral resulta de gran utilidad para realizar búsquedas individuales pero gracias a este dataset se pueden realizar análisis sobre todo el conjunto de datos. La página se encuentra en constante evolución incluyendo nuevos datos, nuevas personas o actualizando los existentes. Debido a esta actualización es necesario disponer de un código capaz de generar el dataset de un modo automático para disponer de la información actualizada en todo momento.
 
 ## 8. Licencia. 
 ● Database released under Open Database License, individual contents under Database Contents License

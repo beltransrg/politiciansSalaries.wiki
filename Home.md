@@ -40,8 +40,7 @@ anteriores presentados en el apartado 6.
 
 
 ## 8. Licencia. 
-● Released Under CC0: Public Domain License.
-
+● Database released under Open Database License, individual contents under Database Contents License
 
 
 ## 10. Dataset. 

@@ -1,0 +1,48 @@
+# Web scraping salarios públicos 
+Práctica 1 de la asignatura Tipología y ciclo de vida de los datos. El objetivo del caso practico es la utilización de técnicas de web scraping mediante el lenguaje de programación Python para la generación de un dataset de carácter público. El dataset generado se compone de un conjunto de atributos asociados a cargos públicos obtenidos del portal de trasparencia de la empresa Newtral (https://transparentia.newtral.es/).
+
+## 1. Contexto. 
+En diciembre de 2018 nacía el primer buscador de sueldos públicos de España, Trasparentia creado por la startup Newtral. El buscador se alimenta de fuentes oficiales y se encuentra en constante evolución. El portal ha publicado la información con el objetivo de aportar datos y transparencia a las preguntas que se pueda hacer la ciudadanía sobre los sueldos de diferentes cargos públicos. 
+Partiendo de esta base, nuestro trabajo ha consistido en recopilar toda la información posible en un dataset de carácter público para que la comunidad científica pueda realizar una labor de análisis más exhaustiva sobre la gestión del dinero público.
+
+## 2. Título. 
+SPANISH_POLITICIANS_SALARIES
+
+## 3. Descripción del dataset. 
+El dataset generado recoge un conjunto de atributos asociados a diferentes cargos públicos. Se compone de una clave natural que es el nombre y una clave primaria autogenerada de manera automática en base al orden en el que está incluido en la página.
+El dataset se compone de un total de --- registros y --- atributos asociados a cada registro.
+
+## 4. Representación gráfica.
+
+
+
+## 5. Contenido.
+Los campos que componen el dataset son:
+Id:(Clave primaria) Identificador numérico asociado al orden de aparición en la página
+Name: Nombre y apellidos de cada persona
+Active: Indicador que identifica si el político se encuentra actualmente en activo (fecha 2021/07/11)
+JobTitle: Cargo público ostentado
+Affiliation: Partido o institución a la que pertenece
+Salary: Salario Bruto que recibe
+Date: Fecha de extracción de la información
+
+## 6. Agradecimientos. 
+Presentar al propietario del conjunto de datos. Es necesario
+incluir citas de análisis anteriores o, en caso de no haberlas, justificar esta
+búsqueda con análisis similares. Justificar qué pasos se han seguido para
+actuar de acuerdo a los principios éticos y legales en el contexto del proyecto.
+
+
+## 7. Inspiración. 
+Explicar por qué es interesante este conjunto de datos y qué
+preguntas se pretenden responder. Es necesario comparar con los análisis
+anteriores presentados en el apartado 6.
+
+
+## 8. Licencia. 
+● Released Under CC0: Public Domain License.
+
+
+
+## 10. Dataset. 
+Publicar el dataset obtenido(*) en formato CSV en Zenodo

@@ -18,13 +18,13 @@ El dataset se compone de un total de --- registros y --- atributos asociados a c
 
 ## 5. Contenido.
 Los campos que componen el dataset son:
-Id:(Clave primaria) Identificador numérico asociado al orden de aparición en la página
-Name: Nombre y apellidos de cada persona
-Active: Indicador que identifica si el político se encuentra actualmente en activo (fecha 2021/07/11)
-JobTitle: Cargo público ostentado
-Affiliation: Partido o institución a la que pertenece
-Salary: Salario Bruto que recibe
-Date: Fecha de extracción de la información
+* Id:(Clave primaria) Identificador numérico asociado al orden de aparición en la página
+* Name: Nombre y apellidos de cada persona
+* Active: Indicador que identifica si el político se encuentra actualmente en activo (fecha 2021/07/11)
+* JobTitle: Cargo público ostentado
+* Affiliation: Partido o institución a la que pertenece
+* Salary: Salario Bruto que recibe
+* Date: Fecha de extracción de la información
 
 ## 6. Agradecimientos. 
 Presentar al propietario del conjunto de datos. Es necesario

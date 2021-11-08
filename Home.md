@@ -54,6 +54,6 @@ El portal de Newtral resulta de gran utilidad para realizar búsquedas individua
 
 
 ## 10. Dataset. 
-Publicar el dataset obtenido(*) en formato CSV en Zenodo
+https://zenodo.org/search?page=1&size=20&q=5655212
 
 

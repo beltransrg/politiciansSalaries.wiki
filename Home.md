@@ -24,7 +24,7 @@ En la carpeta docs/ se puede encontrar el resultado de la extracción en formato
 El dataset generado recoge un conjunto de atributos asociados a diferentes cargos públicos. Se compone de una clave natural que es el nombre y una clave primaria autogenerada de manera automática en base al orden en el que está incluido en la página.
 El dataset se compone de un total de 16941 registros y 14 atributos asociados a cada registro.
 
-## 6. Contenido.
+## 5. Contenido.
 Los campos que componen el dataset son:
 * Id:(Clave primaria) Identificador numérico asociado al orden de aparición en la página
 * Name: Nombre y apellidos de cada persona
@@ -34,22 +34,16 @@ Los campos que componen el dataset son:
 * Salary: Salario Bruto que recibe
 * Date: Fecha de extracción de la información
 
-## 7. Agradecimientos. 
-Presentar al propietario del conjunto de datos. Es necesario
-incluir citas de análisis anteriores o, en caso de no haberlas, justificar esta
-búsqueda con análisis similares. Justificar qué pasos se han seguido para
-actuar de acuerdo a los principios éticos y legales en el contexto del proyecto.
 
-
-## 8. Inspiración.
+## 6. Inspiración.
 La generación de este dataset surge bajo la premisa de poder disponer de una herramienta de análisis de la gestión de los fondos públicos.
 El portal de Newtral resulta de gran utilidad para realizar búsquedas individuales pero gracias a este dataset se pueden realizar análisis sobre todo el conjunto de datos. La página se encuentra en constante evolución incluyendo nuevos datos, nuevas personas o actualizando los existentes. Debido a esta actualización es necesario disponer de un código capaz de generar el dataset de un modo automático para disponer de la información actualizada en todo momento.
 
-## 9. Licencia. 
+## 7. Licencia. 
 ● Database released under Open Database License, individual contents under Database Contents License
 
 
-## 10. Dataset. 
+## 8. Dataset. 
 https://zenodo.org/search?page=1&size=20&q=5655212
 
 

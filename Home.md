@@ -22,7 +22,7 @@ En la carpeta docs/ se puede encontrar el resultado de la extracción en formato
 
 ## 4. Descripción del dataset. 
 El dataset generado recoge un conjunto de atributos asociados a diferentes cargos públicos. Se compone de una clave natural que es el nombre y una clave primaria autogenerada de manera automática en base al orden en el que está incluido en la página.
-El dataset se compone de un total de --- registros y --- atributos asociados a cada registro.
+El dataset se compone de un total de 16941 registros y 14 atributos asociados a cada registro.
 
 ## 5. Representación gráfica.
 

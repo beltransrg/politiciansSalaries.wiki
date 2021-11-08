@@ -2,6 +2,7 @@
 Práctica 1 de la asignatura Tipología y ciclo de vida de los datos. El objetivo del caso practico es la utilización de técnicas de web scraping mediante el lenguaje de programación Python para la generación de un dataset de carácter público. El dataset generado se compone de un conjunto de atributos asociados a los diferentes cargos públicos obtenidos del portal de trasparencia de la empresa Newtral (https://transparentia.newtral.es/).
 ## Autores
 Borja López Gómez (blopezgomez@uoc.edu)
+
 Sergio Beltrán Nuez (sbeltrann@uoc.edu)
 
 
